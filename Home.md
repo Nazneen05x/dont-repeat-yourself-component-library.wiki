@@ -8,3 +8,6 @@
 
 ## Definitions of done ✅
 *  Je hebt je werk gedocumenteerd in de Readme en Wiki (user story, ontwerpbeslissingen, schetsen en code voorbeelden)
+* Je hebt gewerkt volgens de verschillende fases van de development-lifecycle
+* Je een component library hebt gemaakt.
+* De website op Github staat en een live url heeft
