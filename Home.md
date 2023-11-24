@@ -5,3 +5,6 @@
 * [3. Bouwen 🖱️](https://github.com/Nazneen05x/dont-repeat-yourself-component-library/wiki/3.-Bouwen-%F0%9F%96%B1%EF%B8%8F)
 * [4. Integreren ⚙️](https://github.com/Nazneen05x/dont-repeat-yourself-component-library/wiki/4.-Integreren-%E2%9A%99%EF%B8%8F)
 * [5. Testen 🔗](https://github.com/Nazneen05x/dont-repeat-yourself-component-library/wiki/5.-Testen-%F0%9F%94%97)
+
+## Definitions of done ✅
+*  Je hebt je werk gedocumenteerd in de Readme en Wiki (user story, ontwerpbeslissingen, schetsen en code voorbeelden)
