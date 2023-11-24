@@ -1,1 +1,1 @@
-Welcome to the dont-repeat-yourself-component-library wiki!
+## Welcome to the dont-repeat-yourself-component-library wiki!
