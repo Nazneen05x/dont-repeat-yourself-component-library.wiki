@@ -1,8 +1,8 @@
-....
+## 🗣️ Feedback opdrachtgever (ontwerpen)
 
 
 
-## Sprint review
+## Sprint review 👥
 
 ### Vragen:
 
