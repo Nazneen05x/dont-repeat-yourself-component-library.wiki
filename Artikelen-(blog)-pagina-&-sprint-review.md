@@ -13,19 +13,19 @@
 2. Wat vond je van mijn ontwerpen?
 3. Mag er een aparte models komen voor de artikelen pagina, om data uit hygraph te halen?
 
-### Antwoorden op mijn vragen:
+### Antwoorden op mijn vragen
 
 1. 
 2. 
 3.
 
-### Feedback Artikelen (blog) pagina:
+### Feedback Artikelen (blog) pagina
 
 * Meer witruimte (padding) tussen de borders (cards) en buttons.
 * Alle cards de gele kleur en de buttons donker blauwe kleur (Border geel + button blauw).
 * Er komt misschien een intro tekst voor de pagina.
 
-### Artikel detailpagina:
+### Artikel detailpagina
 
 Voor de volgende sprint, moet ik artikel detailpagina's maken. Charley heeft een website gedeeld voor inspiratie voor het ontwerpen van de artikel detailpagina's, De artikel detailpagina's moeten lijken op de over Visual thinking pagina.
 
