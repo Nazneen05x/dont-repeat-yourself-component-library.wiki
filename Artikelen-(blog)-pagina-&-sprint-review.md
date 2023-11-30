@@ -27,4 +27,11 @@
 
 ### Artikel detailpagina:
 
+Voor de volgende sprint, moet ik artikel detailpagina's maken. Charley heeft een website gedeeld voor inspiratie voor het ontwerpen van de artikel detailpagina's, De artikel detailpagina's moeten lijken op de over Visual thinking pagina.
 
+### TO DO
+
+* Figma ontwerpen maken.
+* Charley feedback vragen.
+* Content in hygraph zetten.
+* Gaan bouwen.
