@@ -38,5 +38,5 @@ Voor de volgende sprint, moet ik artikel detailpagina's maken. Charley heeft een
 
 ### Websites
 
-[ OVER VISUAL THINKING](https://dont-repeat-yourself-component-library-tawny.vercel.app/over)
-[charleymuhren](http://charleymuhren.nl/blog/)
+* [ OVER VISUAL THINKING](https://dont-repeat-yourself-component-library-tawny.vercel.app/over)
+* [charleymuhren](http://charleymuhren.nl/blog/)
