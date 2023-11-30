@@ -10,7 +10,7 @@
 
 ### Bekijk hier ons gezamenlijke (team) wiki 👥
 
-[Wiki](https://github.com/kosterm14/dont-repeat-yourself-component-library/wiki)
+* [Wiki](https://github.com/kosterm14/dont-repeat-yourself-component-library/wiki)
 
 ## Definitions of done ✅
 *  **Je hebt je werk gedocumenteerd in de Readme✅ en Wiki (user story, ontwerpbeslissingen, schetsen en code voorbeelden)✅**
