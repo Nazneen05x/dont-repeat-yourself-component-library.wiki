@@ -17,9 +17,9 @@
 
 ### Antwoorden op mijn vragen
 
-1. 
-2. 
-3.
+1. Charley vindt de knoppen goed, het is de juiste maat (size).
+2. Charley vond mijn ontwerpen heel goed en leuk, ze vond het goed dat ze kon kiezen uit verschillende ontwerpen, ze gaf aan dat dit fijn is voor opdrachtgevers.
+3. Charley vindt het goed, we hebben toestemming om nieuwe models toe te voegen in hygraph. 
 
 ### Feedback Artikelen (blog) pagina
 
