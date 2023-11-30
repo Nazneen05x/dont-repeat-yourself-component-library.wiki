@@ -21,6 +21,6 @@
 
 ### Feedback Artikelen (blog) pagina:
 
-* 
-* 
-* 
+* Meer witruimte (padding) tussen de borders (cards) en button.
+* Alle cards de gele kleur en de buttons donker blauwe kleur (Border geel + button blauw).
+* Er komt misschien een intro tekst voor de pagina.
