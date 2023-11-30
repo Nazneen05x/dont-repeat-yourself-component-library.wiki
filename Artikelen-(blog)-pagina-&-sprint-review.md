@@ -10,7 +10,7 @@
 2. Wat vond je van mijn ontwerpen?
 3. Mag er een aparte models komen voor de artikelen pagina, om data uit hygraph te halen?
 
-Antwoorden op mijn vragen:
+### Antwoorden op mijn vragen:
 
 1. 
 2. 
