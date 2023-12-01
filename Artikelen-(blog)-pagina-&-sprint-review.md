@@ -28,6 +28,11 @@
 
 `30/11/23`
 
+Vandaag hadden we een sprint review met de opdrachtgever (Charley). Ik heb de artikelen (blog) pagina laten zien aan Charley, ze was tevreden over de pagina. Ik heb wat feedback ontvangen voor wat aanpassingen aan de pagina. 
+
+Verder heeft Charley aangeven dat ze zo snel mogelijk haar website live wil hebben, omdat docenten ernaar vragen. volgende sprint ga ik beginnen met het ontwerpen en bouwen van de artikel detailpagina’s, Charley gaf aan dat ze dat graag wil.
+
+
 ### Vragen
 
 1. Zijn de koppen goed van de cards? _(In de feedback die ze heeft geven op mijn ontwerpen (artikelen pagina), gaf ze aan dat de koppen groter mogen)_
