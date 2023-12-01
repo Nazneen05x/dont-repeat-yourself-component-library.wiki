@@ -1,6 +1,13 @@
 ## Meeting opdrachtgever (artikelen (blog) pagina) 👥
 `21/11/23`
 
+Vandaag hadden we een meeting met de opdrachtgever (Charley), we hadden de ideeën besproken die we hebben bedacht voor het verbeteren van de website voor de eindgebruiker. 
+
+Tijdens de meeting hadden we ook een gesprek, over welke pagina’s op de homepagina navigatie moeten komen te staan. Charley gaf aan In plaats van de tipruimte pagina wilde ze daar een pagina voor haar artikelen.
+
+Ik stelde de vraag aan Charley of er al ontwerpen zijn voor de artikelenpagina. Charley gaf aan dat er al een prototype is voor de artikelen pagina, maar ze vond het niet passen bij de huisstijl dus er moeten nieuwe ontwerpen gemaakt worden.
+
+
 ### Prototype
 
 <img width="500" alt="Scherm­afbeelding 2023-12-01 om 01 30 40" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-library/assets/112861261/e2ca5956-e188-4714-81f4-acde2583a3e2">
