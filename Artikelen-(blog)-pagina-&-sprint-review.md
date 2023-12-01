@@ -4,6 +4,11 @@
 
 ## Feedback opdrachtgever (ontwerpen) 🗣️
 
+### Feedback opdrachtgever
+
+<img width="600" alt="Scherm­afbeelding 2023-12-01 om 01 20 37" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-library/assets/112861261/d2a1d2f7-106b-4534-ad84-322b385bac15">
+
+
 ### Vraag voor duidelijkheid over de layouts
 
 <img width="500" alt="Scherm­afbeelding 2023-12-01 om 01 11 44" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-library/assets/112861261/ac5fe30d-f25e-4082-b6c8-d83e4a129f53">
