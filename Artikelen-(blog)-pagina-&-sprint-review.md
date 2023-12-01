@@ -1,4 +1,5 @@
 ## Meeting opdrachtgever (artikelen (blog) pagina) 👥
+`21/11/23`
 
 
 ## Feedback opdrachtgever (ontwerpen) 🗣️
