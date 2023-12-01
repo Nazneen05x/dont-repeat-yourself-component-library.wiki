@@ -8,6 +8,10 @@
 
 <img width="500" alt="Scherm­afbeelding 2023-12-01 om 01 20 37" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-library/assets/112861261/d2a1d2f7-106b-4534-ad84-322b385bac15">
 
+### Feedback die beetje onduidelijk is
+
+<img width="500" alt="Scherm­afbeelding 2023-12-01 om 01 22 32" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-library/assets/112861261/a48ba138-932b-42dd-83a2-1fdf3aaadbfe">
+
 
 ### Vraag voor duidelijkheid over de layouts
 
