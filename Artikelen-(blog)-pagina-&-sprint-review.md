@@ -4,6 +4,9 @@
 
 ## Feedback opdrachtgever (ontwerpen) 🗣️
 
+<img width="600" alt="Scherm­afbeelding 2023-12-01 om 01 11 07" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-library/assets/112861261/f05ba467-5083-4707-86e9-dfe5743bdeb1">
+
+<img width="600" alt="Scherm­afbeelding 2023-12-01 om 01 11 44" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-library/assets/112861261/ac5fe30d-f25e-4082-b6c8-d83e4a129f53">
 
 
 ## Sprint review 👥
