@@ -1,6 +1,12 @@
 ## Meeting opdrachtgever (artikelen (blog) pagina) 👥
 `21/11/23`
 
+### Prototype
+
+<img width="500" alt="Scherm­afbeelding 2023-12-01 om 01 30 40" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-library/assets/112861261/e2ca5956-e188-4714-81f4-acde2583a3e2">
+
+<img width="500" alt="Scherm­afbeelding 2023-12-01 om 01 31 06" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-library/assets/112861261/e7d9f9a7-9380-4a47-ab06-693eac01c93b">
+
 
 ## Feedback opdrachtgever (ontwerpen) 🗣️
 
