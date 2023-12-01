@@ -17,6 +17,11 @@ Ik stelde de vraag aan Charley of er al ontwerpen zijn voor de artikelenpagina. 
 
 ## Feedback opdrachtgever (ontwerpen) 🗣️
 
+Gelijk na de meeting die we hadden dinsdag 21 november, ben ik gelijk aan de slag gegaan met het maken van ontwerpen voor de artikelen (blog) pagina. Ik heb verschillende ontwerpen gemaakt voor de opdrachtgever om uit te kiezen, dat vond ze heel fijn. 
+
+Ik heb feedback gevraagd aan de opdrachtgever (Charley), mede-teamleden en medestudenten. Ik heb fijne feedback terug gekregen van de opdrachtgever (Charley). De feedback is in het algemeen duidelijk, alleen waren er twee feedbacken wat minder duidelijk voor mij, de feedback over de layouts was wat onduidelijk voor mij. Ik heb de opdrachtgever (Charley) een bericht gestuurd voor meer duidelijkheid. 
+
+
 ### Feedback opdrachtgever
 
 <img width="500" alt="Scherm­afbeelding 2023-12-01 om 01 20 37" src="https://github.com/Nazneen05x/dont-repeat-yourself-component-library/assets/112861261/d2a1d2f7-106b-4534-ad84-322b385bac15">
