@@ -46,7 +46,7 @@ Voor de volgende sprint, moet ik artikel detailpagina's maken. Charley heeft een
 
 ### TO DO
 
-* Figma ontwerpen maken.
+* Figma ontwerpen maken (mobile + desktop).
 * Charley feedback vragen.
 * Content in hygraph zetten.
 * Gaan bouwen.
